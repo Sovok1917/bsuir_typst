@@ -1,0 +1,4 @@
+[package]
+name = "bsuir_gost"
+version = "0.1.0"
+entrypoint = "lib/stp2024.typ"
